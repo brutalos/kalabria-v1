@@ -1,0 +1,6 @@
+{
+  "name": "Kalabria Website",
+  "project_type": "website",
+  "description": "Full website and webshop for Kalabria with Wolt Drive and Google Maps integration. Reference: https://kalabria-at.brutal.party/",
+  "website_mode": "multipage"
+}
